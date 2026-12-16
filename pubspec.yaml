@@ -1,0 +1,13 @@
+name: quickbasket_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+workspace:
+  - apps/quickbasket
+  - packages/analytics
+  - packages/design_system
+
+dev_dependencies:
+  very_good_analysis: any

@@ -1,0 +1,11 @@
+services:
+  mock_server:
+    build: ./tools/mock_server
+    ports: ["8080:8080"]
+  graphql:
+    image: node:24-alpine
+    working_dir: /data
+    volumes:
+      - ./tools/graphql:/data:ro
+    command: npx --yes json-graphql-server restaurants.json -p 3000 -h 0.0.0.0
+    ports: ["3000:3000"]  

@@ -1,0 +1,1158 @@
+{
+    "restaurants": [
+        {
+            "id": 1,
+            "name": "Spice Route",
+            "cuisine": "North Indian",
+            "area": "Indiranagar",
+            "rating": 4.4,
+            "deliveryMinutes": 30,
+            "costForTwo": 600,
+            "isPureVeg": false,
+            "lat": 12.9719,
+            "lng": 77.6412
+        },
+        {
+            "id": 2,
+            "name": "Dosa Corner",
+            "cuisine": "South Indian",
+            "area": "Jayanagar",
+            "rating": 4.6,
+            "deliveryMinutes": 25,
+            "costForTwo": 250,
+            "isPureVeg": true,
+            "lat": 12.9308,
+            "lng": 77.5838
+        },
+        {
+            "id": 3,
+            "name": "Biryani Bros",
+            "cuisine": "Biryani",
+            "area": "Koramangala",
+            "rating": 4.3,
+            "deliveryMinutes": 35,
+            "costForTwo": 500,
+            "isPureVeg": false,
+            "lat": 12.9352,
+            "lng": 77.6245
+        },
+        {
+            "id": 4,
+            "name": "Wok This Way",
+            "cuisine": "Chinese",
+            "area": "HSR Layout",
+            "rating": 4.1,
+            "deliveryMinutes": 32,
+            "costForTwo": 450,
+            "isPureVeg": false,
+            "lat": 12.9116,
+            "lng": 77.6474
+        },
+        {
+            "id": 5,
+            "name": "Pizza Piazza",
+            "cuisine": "Italian",
+            "area": "Whitefield",
+            "rating": 4.2,
+            "deliveryMinutes": 40,
+            "costForTwo": 700,
+            "isPureVeg": false,
+            "lat": 12.9698,
+            "lng": 77.75
+        },
+        {
+            "id": 6,
+            "name": "Udupi Upahar",
+            "cuisine": "South Indian",
+            "area": "Basavanagudi",
+            "rating": 4.7,
+            "deliveryMinutes": 22,
+            "costForTwo": 200,
+            "isPureVeg": true,
+            "lat": 12.9416,
+            "lng": 77.5736
+        },
+        {
+            "id": 7,
+            "name": "Tandoor Tales",
+            "cuisine": "Mughlai",
+            "area": "MG Road",
+            "rating": 4.3,
+            "deliveryMinutes": 38,
+            "costForTwo": 800,
+            "isPureVeg": false,
+            "lat": 12.9756,
+            "lng": 77.6067
+        },
+        {
+            "id": 8,
+            "name": "Burger Barn",
+            "cuisine": "Burgers",
+            "area": "BTM Layout",
+            "rating": 4.0,
+            "deliveryMinutes": 28,
+            "costForTwo": 400,
+            "isPureVeg": false,
+            "lat": 12.9166,
+            "lng": 77.6101
+        },
+        {
+            "id": 9,
+            "name": "Green Bowl",
+            "cuisine": "Healthy",
+            "area": "Indiranagar",
+            "rating": 4.5,
+            "deliveryMinutes": 26,
+            "costForTwo": 550,
+            "isPureVeg": true,
+            "lat": 12.9784,
+            "lng": 77.6408
+        },
+        {
+            "id": 10,
+            "name": "Chaat Street",
+            "cuisine": "Street Food",
+            "area": "Malleshwaram",
+            "rating": 4.4,
+            "deliveryMinutes": 20,
+            "costForTwo": 200,
+            "isPureVeg": true,
+            "lat": 13.0035,
+            "lng": 77.571
+        },
+        {
+            "id": 11,
+            "name": "Kerala Kitchen",
+            "cuisine": "Kerala",
+            "area": "Electronic City",
+            "rating": 4.3,
+            "deliveryMinutes": 42,
+            "costForTwo": 450,
+            "isPureVeg": false,
+            "lat": 12.8452,
+            "lng": 77.6602
+        },
+        {
+            "id": 12,
+            "name": "Andhra Spice House",
+            "cuisine": "Andhra",
+            "area": "Marathahalli",
+            "rating": 4.2,
+            "deliveryMinutes": 34,
+            "costForTwo": 400,
+            "isPureVeg": false,
+            "lat": 12.9591,
+            "lng": 77.6974
+        },
+        {
+            "id": 13,
+            "name": "The Bengal Table",
+            "cuisine": "Bengali",
+            "area": "Koramangala",
+            "rating": 4.5,
+            "deliveryMinutes": 36,
+            "costForTwo": 650,
+            "isPureVeg": false,
+            "lat": 12.9279,
+            "lng": 77.6271
+        },
+        {
+            "id": 14,
+            "name": "Sushi Sora",
+            "cuisine": "Japanese",
+            "area": "UB City",
+            "rating": 4.6,
+            "deliveryMinutes": 45,
+            "costForTwo": 1400,
+            "isPureVeg": false,
+            "lat": 12.9716,
+            "lng": 77.596
+        },
+        {
+            "id": 15,
+            "name": "Taco Loco",
+            "cuisine": "Mexican",
+            "area": "Church Street",
+            "rating": 4.1,
+            "deliveryMinutes": 33,
+            "costForTwo": 600,
+            "isPureVeg": false,
+            "lat": 12.9751,
+            "lng": 77.6044
+        },
+        {
+            "id": 16,
+            "name": "Rajdhani Rasoi",
+            "cuisine": "Rajasthani",
+            "area": "Jayanagar",
+            "rating": 4.4,
+            "deliveryMinutes": 37,
+            "costForTwo": 500,
+            "isPureVeg": true,
+            "lat": 12.9255,
+            "lng": 77.5937
+        },
+        {
+            "id": 17,
+            "name": "Momo Mania",
+            "cuisine": "Tibetan",
+            "area": "Kammanahalli",
+            "rating": 4.3,
+            "deliveryMinutes": 27,
+            "costForTwo": 300,
+            "isPureVeg": false,
+            "lat": 13.0158,
+            "lng": 77.6378
+        },
+        {
+            "id": 18,
+            "name": "Punjabi Dhaba",
+            "cuisine": "Punjabi",
+            "area": "Hebbal",
+            "rating": 4.2,
+            "deliveryMinutes": 39,
+            "costForTwo": 550,
+            "isPureVeg": false,
+            "lat": 13.0358,
+            "lng": 77.597
+        },
+        {
+            "id": 19,
+            "name": "Gujarati Swad",
+            "cuisine": "Gujarati",
+            "area": "Rajajinagar",
+            "rating": 4.3,
+            "deliveryMinutes": 31,
+            "costForTwo": 400,
+            "isPureVeg": true,
+            "lat": 12.9915,
+            "lng": 77.552
+        },
+        {
+            "id": 20,
+            "name": "Coastal Catch",
+            "cuisine": "Seafood",
+            "area": "Frazer Town",
+            "rating": 4.5,
+            "deliveryMinutes": 40,
+            "costForTwo": 900,
+            "isPureVeg": false,
+            "lat": 12.998,
+            "lng": 77.614
+        },
+        {
+            "id": 21,
+            "name": "Waffle Works",
+            "cuisine": "Desserts",
+            "area": "Koramangala",
+            "rating": 4.6,
+            "deliveryMinutes": 24,
+            "costForTwo": 350,
+            "isPureVeg": true,
+            "lat": 12.9345,
+            "lng": 77.615
+        },
+        {
+            "id": 22,
+            "name": "Chai Point Plus",
+            "cuisine": "Cafe",
+            "area": "Bellandur",
+            "rating": 4.0,
+            "deliveryMinutes": 22,
+            "costForTwo": 250,
+            "isPureVeg": true,
+            "lat": 12.926,
+            "lng": 77.6762
+        },
+        {
+            "id": 23,
+            "name": "Hyderabad House",
+            "cuisine": "Hyderabadi",
+            "area": "Frazer Town",
+            "rating": 4.4,
+            "deliveryMinutes": 36,
+            "costForTwo": 600,
+            "isPureVeg": false,
+            "lat": 13.0012,
+            "lng": 77.6155
+        },
+        {
+            "id": 24,
+            "name": "Thai Orchid",
+            "cuisine": "Thai",
+            "area": "Indiranagar",
+            "rating": 4.3,
+            "deliveryMinutes": 41,
+            "costForTwo": 1000,
+            "isPureVeg": false,
+            "lat": 12.97,
+            "lng": 77.638
+        },
+        {
+            "id": 25,
+            "name": "Mediterraneo",
+            "cuisine": "Mediterranean",
+            "area": "Sadashivanagar",
+            "rating": 4.5,
+            "deliveryMinutes": 43,
+            "costForTwo": 1100,
+            "isPureVeg": true,
+            "lat": 13.0068,
+            "lng": 77.5795
+        },
+        {
+            "id": 26,
+            "name": "Kebab Junction",
+            "cuisine": "Kebabs",
+            "area": "Shivajinagar",
+            "rating": 4.2,
+            "deliveryMinutes": 30,
+            "costForTwo": 450,
+            "isPureVeg": false,
+            "lat": 12.9857,
+            "lng": 77.605
+        },
+        {
+            "id": 27,
+            "name": "Mumbai Vada Pav Co.",
+            "cuisine": "Street Food",
+            "area": "Sarjapur Road",
+            "rating": 4.1,
+            "deliveryMinutes": 23,
+            "costForTwo": 150,
+            "isPureVeg": true,
+            "lat": 12.9081,
+            "lng": 77.6866
+        },
+        {
+            "id": 28,
+            "name": "Ice Cream Igloo",
+            "cuisine": "Desserts",
+            "area": "JP Nagar",
+            "rating": 4.7,
+            "deliveryMinutes": 21,
+            "costForTwo": 300,
+            "isPureVeg": true,
+            "lat": 12.9063,
+            "lng": 77.5857
+        },
+        {
+            "id": 29,
+            "name": "Chettinad Chimney",
+            "cuisine": "Chettinad",
+            "area": "Banashankari",
+            "rating": 4.4,
+            "deliveryMinutes": 38,
+            "costForTwo": 500,
+            "isPureVeg": false,
+            "lat": 12.9255,
+            "lng": 77.5468
+        },
+        {
+            "id": 30,
+            "name": "Salad Studio",
+            "cuisine": "Healthy",
+            "area": "Yelahanka",
+            "rating": 4.2,
+            "deliveryMinutes": 44,
+            "costForTwo": 500,
+            "isPureVeg": true,
+            "lat": 13.1007,
+            "lng": 77.5963
+        },
+        {
+            "id": 31,
+            "name": "Pasta Street",
+            "cuisine": "Italian",
+            "area": "Koramangala",
+            "rating": 4.3,
+            "deliveryMinutes": 34,
+            "costForTwo": 650,
+            "isPureVeg": false,
+            "lat": 12.933,
+            "lng": 77.622
+        },
+        {
+            "id": 32,
+            "name": "Royal Mughlai Darbar",
+            "cuisine": "Mughlai",
+            "area": "Commercial Street",
+            "rating": 4.1,
+            "deliveryMinutes": 39,
+            "costForTwo": 750,
+            "isPureVeg": false,
+            "lat": 12.9822,
+            "lng": 77.6083
+        }
+    ],
+    "dishes": [
+        {
+            "id": 1,
+            "restaurant_id": 1,
+            "name": "Paneer Butter Masala",
+            "price": 249,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 2,
+            "restaurant_id": 1,
+            "name": "Butter Chicken",
+            "price": 329,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 3,
+            "restaurant_id": 1,
+            "name": "Garlic Naan",
+            "price": 69,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 4,
+            "restaurant_id": 2,
+            "name": "Masala Dosa",
+            "price": 129,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 5,
+            "restaurant_id": 2,
+            "name": "Rava Idli",
+            "price": 89,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 6,
+            "restaurant_id": 2,
+            "name": "Filter Coffee",
+            "price": 49,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 7,
+            "restaurant_id": 3,
+            "name": "Chicken Dum Biryani",
+            "price": 299,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 8,
+            "restaurant_id": 3,
+            "name": "Mutton Biryani",
+            "price": 389,
+            "isVeg": false,
+            "isBestseller": false
+        },
+        {
+            "id": 9,
+            "restaurant_id": 3,
+            "name": "Veg Biryani",
+            "price": 229,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 10,
+            "restaurant_id": 4,
+            "name": "Hakka Noodles",
+            "price": 189,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 11,
+            "restaurant_id": 4,
+            "name": "Chilli Chicken",
+            "price": 249,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 12,
+            "restaurant_id": 4,
+            "name": "Veg Manchurian",
+            "price": 199,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 13,
+            "restaurant_id": 5,
+            "name": "Margherita Pizza",
+            "price": 299,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 14,
+            "restaurant_id": 5,
+            "name": "Pepperoni Pizza",
+            "price": 399,
+            "isVeg": false,
+            "isBestseller": false
+        },
+        {
+            "id": 15,
+            "restaurant_id": 5,
+            "name": "Garlic Bread",
+            "price": 149,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 16,
+            "restaurant_id": 6,
+            "name": "Set Dosa",
+            "price": 99,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 17,
+            "restaurant_id": 6,
+            "name": "Bisi Bele Bath",
+            "price": 119,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 18,
+            "restaurant_id": 6,
+            "name": "Kesari Bath",
+            "price": 69,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 19,
+            "restaurant_id": 7,
+            "name": "Chicken Tikka",
+            "price": 329,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 20,
+            "restaurant_id": 7,
+            "name": "Seekh Kebab",
+            "price": 349,
+            "isVeg": false,
+            "isBestseller": false
+        },
+        {
+            "id": 21,
+            "restaurant_id": 7,
+            "name": "Dal Makhani",
+            "price": 239,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 22,
+            "restaurant_id": 8,
+            "name": "Classic Chicken Burger",
+            "price": 199,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 23,
+            "restaurant_id": 8,
+            "name": "Veggie Crunch Burger",
+            "price": 169,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 24,
+            "restaurant_id": 8,
+            "name": "Peri Peri Fries",
+            "price": 129,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 25,
+            "restaurant_id": 9,
+            "name": "Quinoa Salad Bowl",
+            "price": 279,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 26,
+            "restaurant_id": 9,
+            "name": "Avocado Toast",
+            "price": 249,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 27,
+            "restaurant_id": 9,
+            "name": "Cold-Pressed Juice",
+            "price": 149,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 28,
+            "restaurant_id": 10,
+            "name": "Pani Puri",
+            "price": 69,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 29,
+            "restaurant_id": 10,
+            "name": "Pav Bhaji",
+            "price": 129,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 30,
+            "restaurant_id": 10,
+            "name": "Dahi Puri",
+            "price": 89,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 31,
+            "restaurant_id": 11,
+            "name": "Appam with Stew",
+            "price": 179,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 32,
+            "restaurant_id": 11,
+            "name": "Kerala Fish Curry",
+            "price": 299,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 33,
+            "restaurant_id": 11,
+            "name": "Malabar Parotta",
+            "price": 49,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 34,
+            "restaurant_id": 12,
+            "name": "Andhra Meals",
+            "price": 199,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 35,
+            "restaurant_id": 12,
+            "name": "Gongura Chicken",
+            "price": 289,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 36,
+            "restaurant_id": 12,
+            "name": "Pesarattu",
+            "price": 109,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 37,
+            "restaurant_id": 13,
+            "name": "Kosha Mangsho",
+            "price": 349,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 38,
+            "restaurant_id": 13,
+            "name": "Shorshe Ilish",
+            "price": 449,
+            "isVeg": false,
+            "isBestseller": false
+        },
+        {
+            "id": 39,
+            "restaurant_id": 13,
+            "name": "Mishti Doi",
+            "price": 89,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 40,
+            "restaurant_id": 14,
+            "name": "Salmon Nigiri",
+            "price": 499,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 41,
+            "restaurant_id": 14,
+            "name": "Veg California Roll",
+            "price": 399,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 42,
+            "restaurant_id": 14,
+            "name": "Miso Soup",
+            "price": 179,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 43,
+            "restaurant_id": 15,
+            "name": "Chicken Tacos",
+            "price": 279,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 44,
+            "restaurant_id": 15,
+            "name": "Bean Burrito",
+            "price": 249,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 45,
+            "restaurant_id": 15,
+            "name": "Nachos Grande",
+            "price": 229,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 46,
+            "restaurant_id": 16,
+            "name": "Dal Baati Churma",
+            "price": 249,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 47,
+            "restaurant_id": 16,
+            "name": "Gatte ki Sabzi",
+            "price": 199,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 48,
+            "restaurant_id": 16,
+            "name": "Rajasthani Thali",
+            "price": 349,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 49,
+            "restaurant_id": 17,
+            "name": "Steamed Chicken Momos",
+            "price": 149,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 50,
+            "restaurant_id": 17,
+            "name": "Veg Thukpa",
+            "price": 169,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 51,
+            "restaurant_id": 17,
+            "name": "Fried Paneer Momos",
+            "price": 159,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 52,
+            "restaurant_id": 18,
+            "name": "Sarson da Saag & Makki Roti",
+            "price": 229,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 53,
+            "restaurant_id": 18,
+            "name": "Amritsari Kulcha",
+            "price": 179,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 54,
+            "restaurant_id": 18,
+            "name": "Lassi",
+            "price": 89,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 55,
+            "restaurant_id": 19,
+            "name": "Gujarati Thali",
+            "price": 299,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 56,
+            "restaurant_id": 19,
+            "name": "Khaman Dhokla",
+            "price": 99,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 57,
+            "restaurant_id": 19,
+            "name": "Thepla",
+            "price": 89,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 58,
+            "restaurant_id": 20,
+            "name": "Prawn Ghee Roast",
+            "price": 449,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 59,
+            "restaurant_id": 20,
+            "name": "Neer Dosa",
+            "price": 99,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 60,
+            "restaurant_id": 20,
+            "name": "Fish Fry",
+            "price": 329,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 61,
+            "restaurant_id": 21,
+            "name": "Belgian Chocolate Waffle",
+            "price": 199,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 62,
+            "restaurant_id": 21,
+            "name": "Red Velvet Waffle",
+            "price": 219,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 63,
+            "restaurant_id": 21,
+            "name": "Nutella Pancakes",
+            "price": 229,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 64,
+            "restaurant_id": 22,
+            "name": "Masala Chai",
+            "price": 59,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 65,
+            "restaurant_id": 22,
+            "name": "Bun Maska",
+            "price": 69,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 66,
+            "restaurant_id": 22,
+            "name": "Veg Puff",
+            "price": 49,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 67,
+            "restaurant_id": 23,
+            "name": "Hyderabadi Chicken Biryani",
+            "price": 319,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 68,
+            "restaurant_id": 23,
+            "name": "Haleem",
+            "price": 279,
+            "isVeg": false,
+            "isBestseller": false
+        },
+        {
+            "id": 69,
+            "restaurant_id": 23,
+            "name": "Double Ka Meetha",
+            "price": 119,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 70,
+            "restaurant_id": 24,
+            "name": "Thai Green Curry",
+            "price": 359,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 71,
+            "restaurant_id": 24,
+            "name": "Pad Thai",
+            "price": 329,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 72,
+            "restaurant_id": 24,
+            "name": "Tom Yum Soup",
+            "price": 229,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 73,
+            "restaurant_id": 25,
+            "name": "Falafel Platter",
+            "price": 349,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 74,
+            "restaurant_id": 25,
+            "name": "Hummus & Pita",
+            "price": 249,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 75,
+            "restaurant_id": 25,
+            "name": "Greek Salad",
+            "price": 299,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 76,
+            "restaurant_id": 26,
+            "name": "Chicken Shawarma Roll",
+            "price": 149,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 77,
+            "restaurant_id": 26,
+            "name": "Galouti Kebab",
+            "price": 299,
+            "isVeg": false,
+            "isBestseller": false
+        },
+        {
+            "id": 78,
+            "restaurant_id": 26,
+            "name": "Paneer Tikka Roll",
+            "price": 139,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 79,
+            "restaurant_id": 27,
+            "name": "Vada Pav",
+            "price": 39,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 80,
+            "restaurant_id": 27,
+            "name": "Misal Pav",
+            "price": 109,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 81,
+            "restaurant_id": 27,
+            "name": "Cutting Chai",
+            "price": 25,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 82,
+            "restaurant_id": 28,
+            "name": "Death by Chocolate",
+            "price": 189,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 83,
+            "restaurant_id": 28,
+            "name": "Tender Coconut Ice Cream",
+            "price": 129,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 84,
+            "restaurant_id": 28,
+            "name": "Mango Sorbet",
+            "price": 109,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 85,
+            "restaurant_id": 29,
+            "name": "Chettinad Chicken Curry",
+            "price": 289,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 86,
+            "restaurant_id": 29,
+            "name": "Kothu Parotta",
+            "price": 179,
+            "isVeg": false,
+            "isBestseller": false
+        },
+        {
+            "id": 87,
+            "restaurant_id": 29,
+            "name": "Mushroom Pepper Fry",
+            "price": 199,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 88,
+            "restaurant_id": 30,
+            "name": "Protein Power Bowl",
+            "price": 299,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 89,
+            "restaurant_id": 30,
+            "name": "Caesar Salad",
+            "price": 249,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 90,
+            "restaurant_id": 30,
+            "name": "Smoothie Bowl",
+            "price": 219,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 91,
+            "restaurant_id": 31,
+            "name": "Penne Arrabbiata",
+            "price": 269,
+            "isVeg": true,
+            "isBestseller": true
+        },
+        {
+            "id": 92,
+            "restaurant_id": 31,
+            "name": "Chicken Alfredo",
+            "price": 329,
+            "isVeg": false,
+            "isBestseller": false
+        },
+        {
+            "id": 93,
+            "restaurant_id": 31,
+            "name": "Tiramisu",
+            "price": 199,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 94,
+            "restaurant_id": 32,
+            "name": "Mutton Rogan Josh",
+            "price": 389,
+            "isVeg": false,
+            "isBestseller": true
+        },
+        {
+            "id": 95,
+            "restaurant_id": 32,
+            "name": "Shahi Paneer",
+            "price": 259,
+            "isVeg": true,
+            "isBestseller": false
+        },
+        {
+            "id": 96,
+            "restaurant_id": 32,
+            "name": "Sheermal",
+            "price": 79,
+            "isVeg": true,
+            "isBestseller": false
+        }
+    ]
+}

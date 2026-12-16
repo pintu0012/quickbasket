@@ -1,0 +1,31 @@
+name: CI
+on:
+  pull_request:
+  push: 
+    branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.1
+          channel: stable
+          cache: true
+      - name: Install dependencies
+        run: flutter pub get
+      - run: dart format --output=none --set-exit-if-changed apps packages tools
+      - run: flutter analyze apps packages
+      - name: Flutter tests
+        run: |
+          set -e
+          for d in apps/quickbasket packages/*; do (cd "$d" && flutter test); done
+      - name: Mock Server
+        working-directory: tools/mock_server
+        run: dart pub get && dart analyze && dart test
