@@ -2,6 +2,7 @@
 A Flutter food & grocery delivery app built to demonstrate senior-level Flutter engineering.
 
 <!-- CI badge goes here (step 10) -->
+![CI](https://github.com/pintu0012/quickbasket/actions/workflows/pr.yml/badge.svg)
 
 ## Features
 Coming soon.
