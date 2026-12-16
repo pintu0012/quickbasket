@@ -1,0 +1,23 @@
+# QuickBasket
+A Flutter food & grocery delivery app built to demonstrate senior-level Flutter engineering.
+
+<!-- CI badge goes here (step 10) -->
+
+## Features
+Coming soon.
+
+## Concepts Demonstrated
+| Concept | Where | Proof |
+|---|---|---|
+
+## Architecture
+Feature-first Clean Architecture. See [ADRs](docs/adr).
+
+## Getting started
+docker compose up -d
+flutter pub get
+cd apps/quickbasket
+flutter run --flavor dev --dart-define-from-file=config/dev.json
+
+## Testing
+## Roadmap
