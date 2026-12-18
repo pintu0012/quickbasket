@@ -10,6 +10,7 @@ Coming soon.
 ## Concepts Demonstrated
 | Concept | Where | Proof |
 |---|---|---|
+| Sealed Result/Failure, exhaustive error handling | `lib/core/result/result.dart` | `test/code/result/result+test.dart` | 
 
 ## Architecture
 Feature-first Clean Architecture. See [ADRs](docs/adr).
