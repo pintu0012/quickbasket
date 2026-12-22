@@ -10,7 +10,8 @@ Coming soon.
 ## Concepts Demonstrated
 | Concept | Where | Proof |
 |---|---|---|
-| Sealed Result/Failure, exhaustive error handling | `lib/core/result/result.dart` | `test/code/result/result+test.dart` | 
+| Sealed Result/Failure, exhaustive error handling | `lib/core/result/result.dart` | `test/code/result/result+test.dart` |
+| Global error handling (framework, async, ErrorWidget) | `lib/app/error_handling.dart` | `test/app/error_handling_test.dart` | 
 
 ## Architecture
 Feature-first Clean Architecture. See [ADRs](docs/adr).
