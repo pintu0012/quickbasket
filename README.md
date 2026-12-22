@@ -12,6 +12,8 @@ Coming soon.
 |---|---|---|
 | Sealed Result/Failure, exhaustive error handling | `lib/core/result/result.dart` | `test/code/result/result+test.dart` |
 | Global error handling (framework, async, ErrorWidget) | `lib/app/error_handling.dart` | `test/app/error_handling_test.dart` | 
+| Generic typed API client returning Result<T> | `lib/core/network/api_client.dart` | `test/core/network/api_client_test.dart` |
+| Secrets redacted from debug logs | `lib/core/network/redacting_log_interceptor.dart` | `test/core/network/redact_test.dart` |
 
 ## Architecture
 Feature-first Clean Architecture. See [ADRs](docs/adr).
